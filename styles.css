@@ -564,7 +564,7 @@ input:focus-visible {
 
 .dashboard-toolbar {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(27rem, 38rem);
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem 1.5rem;
   align-items: start;
 }
@@ -702,6 +702,11 @@ input:focus-visible {
   border-spacing: 0;
   table-layout: fixed;
   font-size: 0.78rem;
+}
+
+.assurance-matrix.domain-filtered {
+  min-width: 0;
+  table-layout: auto;
 }
 
 .assurance-matrix th,

@@ -20,7 +20,7 @@
 <li class="nav-group"><a class="nav-group-link" href="governance-capabilities.html">Governance Framework</a><details class="nav-menu"><summary aria-label="More Governance Framework pages">Pages</summary><ul class="nav-submenu"><li><a href="vision-and-scope.html">Vision and Scope</a></li><li><a href="business-glossary.html">Business Glossary</a></li><li><a href="governance-principles.html">Governance Principles</a></li><li><a href="governance-capabilities.html">Governance Capabilities</a></li><li><a href="governance-controls.html">Governance Controls</a></li></ul></details></li>
 <li class="nav-group is-current"><a class="nav-group-link" href="enterprise-discovery.html">Assessment Methodology</a><details class="nav-menu"><summary aria-label="More Assessment Methodology pages">Pages</summary><ul class="nav-submenu"><li><a href="assessment-principles.html">Assessment Principles</a></li><li><a href="enterprise-discovery.html">Enterprise Discovery</a></li><li><a href="assessment-scope.html" aria-current="page">Assessment Scope</a></li><li><a href="governance-maturity.html">Governance Maturity</a></li><li><a href="maturity-criteria.html">Maturity Criteria</a></li><li><a href="assurance-evidence.html">Assurance Evidence</a></li><li><a href="evidence-confidence.html">Evidence Confidence</a></li><li><a href="assessment-coverage.html">Assessment Coverage</a></li><li><a href="dashboard-indicators.html">Dashboard Indicators</a></li><li><a href="assessment-lifecycle.html">Assessment Lifecycle</a></li><li><a href="assessment-statuses.html">Assessment Statuses</a></li><li><a href="assessment-findings.html">Assessment Findings</a></li><li><a href="governance-improvement.html">Governance Improvement</a></li><li><a href="improvement-roadmap.html">Improvement Roadmap</a></li></ul></details></li>
 <li class="nav-group"><a class="nav-group-link" href="information-architecture.html">Information Architecture</a><details class="nav-menu"><summary aria-label="More Information Architecture pages">Pages</summary><ul class="nav-submenu"><li><a href="information-architecture.html">Information Architecture</a></li><li><a href="enterprise-context-model.html">Enterprise Context Model</a></li><li><a href="governance-reference-model.html">Governance Reference Model</a></li><li><a href="governance-assessment-model.html">Governance Assessment Model</a></li><li><a href="governance-improvement-model.html">Governance Improvement Model</a></li><li><a href="model-explorer.html">Model Explorer</a></li><li><a href="model-catalogue.html">Model Catalogue</a></li><li><a href="model-constraints.html">Model Constraints</a></li><li><a href="model-metamodel.html">Model Metamodel</a></li><li><a href="identity-temporal-semantics.html">Identity and Temporal Semantics</a></li></ul></details></li>
-<li class="nav-group"><a class="nav-group-link" href="case-studies.html">Case Studies</a><details class="nav-menu"><summary aria-label="More Case Studies pages">Pages</summary><ul class="nav-submenu"><li><a href="case-studies.html">Case Studies</a></li><li><a href="telecommunications-showcase.html">Telecommunications Showcase</a></li><li><a href="telecommunications-enterprise-overview.html">Enterprise Overview</a></li><li><a href="telecommunications-business-architecture.html">Business Architecture</a></li><li><a href="telecommunications-data-landscape.html">Data Landscape</a></li><li><a href="telecommunications-stakeholders.html">Stakeholders and Accountability</a></li><li><a href="telecommunications-governance-discovery.html">Governance Discovery</a></li><li><a href="telecommunications-assessment-scope.html">Assessment Scope</a></li><li><a href="telecommunications-assessment-results.html">Assessment Results</a></li><li><a href="telecommunications-evidence-catalogue.html">Evidence Catalogue</a></li><li><a href="telecommunications-findings-risks.html">Findings and Risks</a></li><li><a href="telecommunications-improvement-roadmap.html">Improvement Roadmap</a></li><li><a href="telecommunications-demonstration.html">Showcase Demonstration</a></li><li><a href="telecommunications-historical-dashboard.html">Historical Dashboard</a></li></ul></details></li>
+<li class="nav-group"><a class="nav-group-link" href="case-studies.html">Case Studies</a><details class="nav-menu"><summary aria-label="More Case Studies pages">Pages</summary><ul class="nav-submenu"><li><a href="case-studies.html">Case Studies</a></li><li><a href="telecommunications-showcase.html">Telecommunications Showcase</a></li><li><a href="telecommunications-enterprise-overview.html">Enterprise Overview</a></li><li><a href="telecommunications-business-architecture.html">Business Architecture</a></li><li><a href="telecommunications-data-landscape.html">Data Landscape</a></li><li><a href="telecommunications-stakeholders.html">Stakeholders and Accountability</a></li><li><a href="telecommunications-governance-discovery.html">Governance Discovery</a></li><li><a href="telecommunications-assessment-scope.html">Assessment Scope</a></li><li><a href="telecommunications-assessment-results.html">Assessment Results</a></li><li><a href="telecommunications-evidence-catalogue.html">Evidence Catalogue</a></li><li><a href="telecommunications-findings-risks.html">Findings and Risks</a></li><li><a href="telecommunications-improvement-roadmap.html">Improvement Roadmap</a></li><li><a href="telecommunications-demonstration.html">Showcase Demonstration</a></li></ul></details></li>
 <li class="nav-group"><a class="nav-group-link" href="governance-assurance-dashboard.html">Assurance Dashboard</a><details class="nav-menu"><summary aria-label="More Assurance Dashboard pages">Pages</summary><ul class="nav-submenu"><li><a href="governance-assurance-dashboard.html">Governance Assurance Dashboard</a></li></ul></details></li>
 <li class="nav-group"><a class="nav-group-link" href="development-dashboard.html">Development</a><details class="nav-menu"><summary aria-label="More Development pages">Pages</summary><ul class="nav-submenu"><li><a href="development-dashboard.html">Framework Development Dashboard</a></li><li><a href="outstanding-decisions.html">Outstanding Decisions</a></li></ul></details></li>
         </ul>
@@ -86,41 +86,26 @@
         update();
       }
 
-      const periodFilter = document.querySelector("[data-period-filter]");
-      const contextFilter = document.querySelector("[data-context-filter]");
-      const updateScope = () => {
-        if (periodFilter) {
-          for (const panel of document.querySelectorAll("[data-period]")) {
-            panel.hidden = panel.dataset.period !== periodFilter.value;
-          }
+      const domainFilter = document.querySelector("[data-dashboard-domain]");
+      const capabilityFilter = document.querySelector("[data-dashboard-capability-filter]");
+      const updateDashboard = () => {
+        if (!domainFilter || !capabilityFilter) return;
+        for (const cell of document.querySelectorAll("[data-domain]")) {
+          cell.hidden = domainFilter.value !== "all" && cell.dataset.domain !== domainFilter.value;
         }
-        if (contextFilter) {
-          for (const row of document.querySelectorAll("[data-context]")) {
-            row.hidden = contextFilter.value !== "all" && row.dataset.context !== contextFilter.value;
-          }
+        for (const heading of document.querySelectorAll(".matrix-group-heading th")) {
+          heading.colSpan = 1 + (domainFilter.value === "all" ? domainFilter.options.length - 1 : 1);
         }
-      };
-      if (periodFilter) periodFilter.addEventListener("change", updateScope);
-      if (contextFilter) contextFilter.addEventListener("change", updateScope);
-      updateScope();
-
-      const criterionCapabilityFilter = document.querySelector("[data-criterion-capability-filter]");
-      const criterionStatus = document.querySelector("[data-criterion-status]");
-      const updateCriterionCapability = () => {
-        if (!criterionCapabilityFilter) return;
-        const selected = criterionCapabilityFilter.value;
-        for (const section of document.querySelectorAll("[data-criterion-capability]")) {
-          section.hidden = section.dataset.criterionCapability !== selected;
+        for (const matrix of document.querySelectorAll(".assurance-matrix")) {
+          matrix.classList.toggle("domain-filtered", domainFilter.value !== "all");
         }
-        if (criterionStatus) {
-          const option = criterionCapabilityFilter.options[criterionCapabilityFilter.selectedIndex];
-          criterionStatus.textContent = `Showing five acceptance criteria for ${option.text}.`;
+        for (const row of document.querySelectorAll("[data-dashboard-capability]")) {
+          row.hidden = capabilityFilter.value !== "all" && row.dataset.dashboardCapability !== capabilityFilter.value;
         }
       };
-      if (criterionCapabilityFilter) {
-        criterionCapabilityFilter.addEventListener("change", updateCriterionCapability);
-      }
-      updateCriterionCapability();
+      if (domainFilter) domainFilter.addEventListener("change", updateDashboard);
+      if (capabilityFilter) capabilityFilter.addEventListener("change", updateDashboard);
+      updateDashboard();
 
       const evidenceSearch = document.querySelector("[data-evidence-search]");
       if (evidenceSearch) {
