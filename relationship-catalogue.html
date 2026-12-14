@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Generated from the authoritative logical model.">
+  <title>Relationship catalogue | Enterprise Data Governance Assurance</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell">
+      <p class="eyebrow">Enterprise Data Governance Assurance</p>
+      <p class="site-name">Governance assurance framework</p>
+      <p class="source-note">Generated from version-controlled repository artefacts. Proposed content is not approved by its presence.</p>
+      <nav aria-label="Primary navigation">
+        <ul class="navigation">
+          <li class="nav-home"><a href="index.html">Home</a></li>
+<li class="nav-group"><a class="nav-group-link" href="governance-capabilities.html">Governance Framework</a><details class="nav-menu"><summary aria-label="More Governance Framework pages">Pages</summary><ul class="nav-submenu"><li><a href="vision-and-scope.html">Vision and Scope</a></li><li><a href="business-glossary.html">Business Glossary</a></li><li><a href="governance-principles.html">Governance Principles</a></li><li><a href="governance-capabilities.html">Governance Capabilities</a></li><li><a href="governance-controls.html">Governance Controls</a></li></ul></details></li>
+<li class="nav-group"><a class="nav-group-link" href="enterprise-discovery.html">Assessment Methodology</a><details class="nav-menu"><summary aria-label="More Assessment Methodology pages">Pages</summary><ul class="nav-submenu"><li><a href="assessment-principles.html">Assessment Principles</a></li><li><a href="enterprise-discovery.html">Enterprise Discovery</a></li><li><a href="assessment-scope.html">Assessment Scope</a></li><li><a href="governance-maturity.html">Governance Maturity</a></li><li><a href="maturity-criteria.html">Maturity Criteria</a></li><li><a href="assurance-evidence.html">Assurance Evidence</a></li><li><a href="evidence-confidence.html">Evidence Confidence</a></li><li><a href="assessment-coverage.html">Assessment Coverage</a></li><li><a href="dashboard-indicators.html">Dashboard Indicators</a></li><li><a href="assessment-lifecycle.html">Assessment Lifecycle</a></li><li><a href="assessment-statuses.html">Assessment Statuses</a></li><li><a href="assessment-findings.html">Assessment Findings</a></li><li><a href="governance-improvement.html">Governance Improvement</a></li><li><a href="improvement-roadmap.html">Improvement Roadmap</a></li></ul></details></li>
+<li class="nav-group"><a class="nav-group-link" href="information-architecture.html">Information Architecture</a><details class="nav-menu"><summary aria-label="More Information Architecture pages">Pages</summary><ul class="nav-submenu"><li><a href="information-architecture.html">Information Architecture</a></li><li><a href="enterprise-context-model.html">Enterprise Context Model</a></li><li><a href="governance-reference-model.html">Governance Reference Model</a></li><li><a href="governance-assessment-model.html">Governance Assessment Model</a></li><li><a href="governance-improvement-model.html">Governance Improvement Model</a></li><li><a href="model-explorer.html">Model Explorer</a></li><li><a href="model-catalogue.html">Model Catalogue</a></li><li><a href="model-constraints.html">Model Constraints</a></li><li><a href="model-metamodel.html">Model Metamodel</a></li><li><a href="identity-temporal-semantics.html">Identity and Temporal Semantics</a></li></ul></details></li>
+<li class="nav-group"><a class="nav-group-link" href="case-studies.html">Case Studies</a><details class="nav-menu"><summary aria-label="More Case Studies pages">Pages</summary><ul class="nav-submenu"><li><a href="case-studies.html">Case Studies</a></li><li><a href="telecommunications-showcase.html">Telecommunications Showcase</a></li><li><a href="telecommunications-enterprise-overview.html">Enterprise Overview</a></li><li><a href="telecommunications-business-architecture.html">Business Architecture</a></li><li><a href="telecommunications-data-landscape.html">Data Landscape</a></li><li><a href="telecommunications-stakeholders.html">Stakeholders and Accountability</a></li><li><a href="telecommunications-governance-discovery.html">Governance Discovery</a></li><li><a href="telecommunications-assessment-scope.html">Assessment Scope</a></li><li><a href="telecommunications-assessment-results.html">Assessment Results</a></li><li><a href="telecommunications-evidence-catalogue.html">Evidence Catalogue</a></li><li><a href="telecommunications-findings-risks.html">Findings and Risks</a></li><li><a href="telecommunications-improvement-roadmap.html">Improvement Roadmap</a></li><li><a href="telecommunications-demonstration.html">Showcase Demonstration</a></li></ul></details></li>
+<li class="nav-group"><a class="nav-group-link" href="governance-assurance-dashboard.html">Assurance Dashboard</a><details class="nav-menu"><summary aria-label="More Assurance Dashboard pages">Pages</summary><ul class="nav-submenu"><li><a href="governance-assurance-dashboard.html">Governance Assurance Dashboard</a></li></ul></details></li>
+<li class="nav-group"><a class="nav-group-link" href="development-dashboard.html">Development</a><details class="nav-menu"><summary aria-label="More Development pages">Pages</summary><ul class="nav-submenu"><li><a href="development-dashboard.html">Framework Development Dashboard</a></li><li><a href="outstanding-decisions.html">Outstanding Decisions</a></li></ul></details></li>
+        </ul>
+      </nav>
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="shell">
+    <header class="page-heading">
+      <p class="eyebrow">Repository-derived publication</p>
+      <h1>Relationship catalogue</h1>
+      <p>Generated from the authoritative logical model.</p>
+
+    </header>
+    <p><a href="model-catalogue.html">Back to Model Catalogue</a></p><section class="source-document"><h2 id="relationship-catalogue">Relationship catalogue</h2>
+<p>Authoritative source: <code>models/logical/model.json</code></p>
+<h3 id="enterprise-organisation-participation">Enterprise Organisation Participation</h3>
+<p>An enterprise may participate with many organisations and an organisation may participate in many enterprises.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-Enterprise</td><td>participating enterprise</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-Organisation</td><td>participating organisation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="organisational-unit-structural-containment">Organisational Unit Structural Containment</h3>
+<p>An organisation structurally contains organisational units.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-Organisation</td><td>containing organisation</td><td>1</td><td>1</td></tr>
+<tr><td>IE-OrganisationalUnit</td><td>contained unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="organisational-unit-structural-hierarchy">Organisational Unit Structural Hierarchy</h3>
+<p>An organisational unit may have at most one structural parent and may have multiple children.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-OrganisationalUnit</td><td>parent unit</td><td>0</td><td>1</td></tr>
+<tr><td>IE-OrganisationalUnit</td><td>child unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="business-domain-and-data-domain-alignment">Business Domain and Data Domain Alignment</h3>
+<p>A business domain may relate to many data domains and vice versa.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-BusinessDomain</td><td>business context</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-DataDomain</td><td>related data context</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="data-product-composition">Data Product Composition</h3>
+<p>A data product may comprise many data assets and a data asset may support many data products.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-DataProduct</td><td>consuming product</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-DataAsset</td><td>supporting asset</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="application-data-asset-use">Application Data Asset Use</h3>
+<p>An application may use many data assets and a data asset may be used by many applications.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-Application</td><td>using application</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-DataAsset</td><td>used asset</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="party-responsibility-assignment">Party Responsibility Assignment</h3>
+<p>A party may hold many responsibility assignments.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-Party</td><td>responsible party</td><td>1</td><td>1</td></tr>
+<tr><td>IE-ResponsibilityAssignment</td><td>assignment</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="responsibility-definition-assignment">Responsibility Definition Assignment</h3>
+<p>A responsibility definition may be assigned through many assignments.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ResponsibilityDefinition</td><td>defined responsibility</td><td>1</td><td>1</td></tr>
+<tr><td>IE-ResponsibilityAssignment</td><td>assignment</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-subject-enterprise-element">Assessment Subject Enterprise Element</h3>
+<p>An assessment subject refers to one enterprise element in context.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-EnterpriseElement</td><td>reference enterprise element</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentSubject</td><td>contextual assessment subject</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-unit-subject">Assessment Unit Subject</h3>
+<p>An assessment unit identifies one assessment subject.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentSubject</td><td>reference assessment subject</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentUnit</td><td>contextual assessment unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-unit-capability">Assessment Unit Capability</h3>
+<p>An assessment unit evaluates one governance capability.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-GovernanceCapability</td><td>reference governance capability</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentUnit</td><td>contextual assessment unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-unit-context">Assessment Unit Context</h3>
+<p>An assessment unit identifies one relevant assessment context.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentContext</td><td>reference assessment context</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentUnit</td><td>contextual assessment unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-unit-period">Assessment Unit Period</h3>
+<p>An assessment unit identifies its applicable assessment period.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentPeriod</td><td>applicable assessment period</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentUnit</td><td>contextual assessment unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="governance-assessment-unit">Governance Assessment Unit</h3>
+<p>A governance assessment contains many assessment units.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-GovernanceAssessment</td><td>undertaking</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentUnit</td><td>assessment unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-unit-applicability">Assessment Unit Applicability</h3>
+<p>An assessment unit may have successive applicability determinations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentUnit</td><td>assessed unit</td><td>1</td><td>1</td></tr>
+<tr><td>IE-ApplicabilityDetermination</td><td>determination</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-unit-criterion-instance">Assessment Unit Criterion Instance</h3>
+<p>An assessment unit contains one or more criterion instances.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentUnit</td><td>assessed unit</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentCriterionInstance</td><td>criterion instance</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="criterion-instance-evaluation">Criterion Instance Evaluation</h3>
+<p>A criterion instance may have successive evaluations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentCriterionInstance</td><td>criterion instance</td><td>1</td><td>1</td></tr>
+<tr><td>IE-CriterionEvaluation</td><td>evaluation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="evidence-item-version">Evidence Item Version</h3>
+<p>An evidence item has one or more preserved versions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-EvidenceItem</td><td>evidence item</td><td>1</td><td>1</td></tr>
+<tr><td>IE-EvidenceItemVersion</td><td>item version</td><td>1</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="evidence-version-evaluation">Evidence Version Evaluation</h3>
+<p>An evidence item version may have successive contextual evaluations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-EvidenceItemVersion</td><td>item version</td><td>1</td><td>1</td></tr>
+<tr><td>IE-EvidenceEvaluation</td><td>evaluation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="requirement-instance-evaluation">Requirement Instance Evaluation</h3>
+<p>A requirement instance may have successive sufficiency evaluations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-EvidenceRequirementInstance</td><td>requirement instance</td><td>1</td><td>1</td></tr>
+<tr><td>IE-EvidenceRequirementEvaluation</td><td>sufficiency evaluation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-unit-conclusion">Assessment Unit Conclusion</h3>
+<p>An assessment unit may have successive contextual conclusions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentUnit</td><td>assessed unit</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentConclusion</td><td>conclusion</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="conclusion-supporting-criterion-evaluation">Conclusion Supporting Criterion Evaluation</h3>
+<p>An assessment conclusion supports itself with explicit historical criterion evaluations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentConclusion</td><td>conclusion</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-CriterionEvaluation</td><td>supporting evaluation</td><td>1</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="conclusion-approval">Conclusion Approval</h3>
+<p>An assessment conclusion may have one or more approval decisions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentConclusion</td><td>conclusion</td><td>1</td><td>1</td></tr>
+<tr><td>IE-ConclusionApproval</td><td>approval decision</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-finding-conclusion">Assessment Finding Conclusion</h3>
+<p>A finding may relate to many conclusions and a conclusion may support many findings.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentFinding</td><td>finding</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-AssessmentConclusion</td><td>related conclusion</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="finding-classification">Finding Classification</h3>
+<p>A finding may have multiple classifications.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentFinding</td><td>finding</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-FindingClassification</td><td>classification</td><td>1</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="finding-severity-determination">Finding Severity Determination</h3>
+<p>A finding may have successive contextual severity determinations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentFinding</td><td>finding</td><td>1</td><td>1</td></tr>
+<tr><td>IE-FindingSeverityDetermination</td><td>severity determination</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="severity-classification-determination">Severity Classification Determination</h3>
+<p>A severity determination identifies one governed severity classification.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-FindingSeverityDetermination</td><td>determination</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-FindingSeverity</td><td>severity</td><td>1</td><td>1</td></tr>
+</tbody></table></div>
+<h3 id="recommendation-finding">Recommendation Finding</h3>
+<p>A recommendation may address many findings and a finding may lead to many recommendations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-Recommendation</td><td>recommendation</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-AssessmentFinding</td><td>finding</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="management-decision-recommendation">Management Decision Recommendation</h3>
+<p>A management decision may respond to many recommendations and a recommendation may have many decisions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ManagementDecision</td><td>decision</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-Recommendation</td><td>recommendation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="improvement-action-recommendation">Improvement Action Recommendation</h3>
+<p>An improvement action may implement many recommendations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ImprovementAction</td><td>action</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-Recommendation</td><td>recommendation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="improvement-initiative-action">Improvement Initiative Action</h3>
+<p>An initiative coordinates many improvement actions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ImprovementInitiative</td><td>initiative</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-ImprovementAction</td><td>action</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="capability-maturity-definition">Capability Maturity Definition</h3>
+<p>A governance capability and maturity level have one applicable maturity definition per combination.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-GovernanceCapability</td><td>capability</td><td>1</td><td>1</td></tr>
+<tr><td>IE-CapabilityMaturityDefinition</td><td>maturity definition</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="maturity-level-definition">Maturity Level Definition</h3>
+<p>A maturity level may be represented by many capability maturity definitions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-MaturityLevel</td><td>level</td><td>1</td><td>1</td></tr>
+<tr><td>IE-CapabilityMaturityDefinition</td><td>capability definition</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="maturity-acceptance-criterion">Maturity Acceptance Criterion</h3>
+<p>Capability maturity definitions and acceptance criteria participate many-to-many.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-CapabilityMaturityDefinition</td><td>maturity definition</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-AcceptanceCriterion</td><td>acceptance criterion</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="capability-control-objective">Capability Control Objective</h3>
+<p>Capabilities and control objectives participate many-to-many.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-GovernanceCapability</td><td>capability</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-ControlObjective</td><td>objective</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="control-objective-governance-control">Control Objective Governance Control</h3>
+<p>Control objectives and governance controls participate many-to-many.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ControlObjective</td><td>objective</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-GovernanceControl</td><td>control</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="governance-control-implementation">Governance Control Implementation</h3>
+<p>A governance control may be implemented through many enterprise implementations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-GovernanceControl</td><td>reference control</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-ControlImplementation</td><td>implementation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="criterion-evidence-requirement">Criterion Evidence Requirement</h3>
+<p>Acceptance criteria and evidence requirements participate many-to-many.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AcceptanceCriterion</td><td>criterion</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-EvidenceRequirement</td><td>evidence requirement</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-mandate-assessment">Assessment Mandate Assessment</h3>
+<p>An assessment mandate authorises one or more governance assessments.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentMandate</td><td>mandate</td><td>1</td><td>1</td></tr>
+<tr><td>IE-GovernanceAssessment</td><td>assessment</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-scope-version">Assessment Scope Version</h3>
+<p>An assessment scope has historical scope versions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentScope</td><td>scope</td><td>1</td><td>1</td></tr>
+<tr><td>IE-ScopeVersion</td><td>scope version</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="evidence-requirement-instance-requirement">Evidence Requirement Instance Requirement</h3>
+<p>A requirement instance identifies one reusable evidence requirement.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-EvidenceRequirement</td><td>reference evidence requirement</td><td>1</td><td>1</td></tr>
+<tr><td>IE-EvidenceRequirementInstance</td><td>contextual requirement instance</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="criterion-instance-acceptance-criterion">Criterion Instance Acceptance Criterion</h3>
+<p>A criterion instance identifies one acceptance criterion.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AcceptanceCriterion</td><td>reference acceptance criterion</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentCriterionInstance</td><td>contextual criterion instance</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="evidence-evaluation-requirement-evaluation">Evidence Evaluation Requirement Evaluation</h3>
+<p>A requirement evaluation may consider many evidence evaluations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-EvidenceRequirementEvaluation</td><td>requirement evaluation</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-EvidenceEvaluation</td><td>evidence evaluation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="assessment-conclusion-limitation">Assessment Conclusion Limitation</h3>
+<p>An assessment conclusion may record many assessment limitations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentConclusion</td><td>conclusion</td><td>0</td><td>unbounded</td></tr>
+<tr><td>IE-AssessmentLimitation</td><td>limitation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="finding-root-cause-assertion">Finding Root Cause Assertion</h3>
+<p>A finding may have suspected or substantiated root cause assertions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentFinding</td><td>finding</td><td>1</td><td>1</td></tr>
+<tr><td>IE-RootCauseAssertion</td><td>root cause assertion</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="finding-business-impact">Finding Business Impact</h3>
+<p>A finding may have many business impact descriptions.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentFinding</td><td>finding</td><td>1</td><td>1</td></tr>
+<tr><td>IE-BusinessImpact</td><td>business impact</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="action-effectiveness-evaluation">Action Effectiveness Evaluation</h3>
+<p>An improvement action may have successive effectiveness evaluations.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ImprovementAction</td><td>action</td><td>1</td><td>1</td></tr>
+<tr><td>IE-EffectivenessEvaluation</td><td>evaluation</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="indicator-definition-result">Indicator Definition Result</h3>
+<p>A result derives from one indicator definition.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-IndicatorDefinition</td><td>definition</td><td>1</td><td>1</td></tr>
+<tr><td>IE-IndicatorResult</td><td>result</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="population-member-version">Population Member Version</h3>
+<p>A population member belongs to exactly one population version.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-AssessmentPopulationVersion</td><td>population version</td><td>1</td><td>1</td></tr>
+<tr><td>IE-PopulationMember</td><td>population member</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="population-member-unit">Population Member Unit</h3>
+<p>A population member identifies exactly one assessment unit.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-PopulationMember</td><td>population member</td><td>1</td><td>1</td></tr>
+<tr><td>IE-AssessmentUnit</td><td>assessment unit</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="action-dependency-predecessor">Action Dependency Predecessor</h3>
+<p>An action dependency identifies exactly one predecessor improvement action.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ActionDependency</td><td>action dependency</td><td>1</td><td>1</td></tr>
+<tr><td>IE-ImprovementAction</td><td>predecessor action</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div>
+<h3 id="action-dependency-successor">Action Dependency Successor</h3>
+<p>An action dependency identifies exactly one successor improvement action.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Related entity</th>
+<th scope="col">Role</th>
+<th scope="col">Minimum</th>
+<th scope="col">Maximum</th>
+</tr></thead><tbody>
+<tr><td>IE-ActionDependency</td><td>action dependency</td><td>1</td><td>1</td></tr>
+<tr><td>IE-ImprovementAction</td><td>successor action</td><td>0</td><td>unbounded</td></tr>
+</tbody></table></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell">
+      <p>Source repositories remain authoritative. This portal is generated; the telecommunications showcase is explicitly fictional and is not a real organisational assurance opinion.</p>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const input = document.querySelector("[data-catalogue-search]");
+      if (input) {
+        const cards = [...document.querySelectorAll("[data-searchable]")];
+        const status = document.querySelector("[data-search-status]");
+        const update = () => {
+          const query = input.value.trim().toLocaleLowerCase();
+          let visible = 0;
+          for (const card of cards) {
+            const matches = card.dataset.search.includes(query);
+            card.hidden = !matches;
+            if (matches) visible += 1;
+          }
+          status.textContent = `${visible} of ${cards.length} entries shown`;
+        };
+        input.addEventListener("input", update);
+        update();
+      }
+
+      const periodFilter = document.querySelector("[data-period-filter]");
+      const contextFilter = document.querySelector("[data-context-filter]");
+      const updateScope = () => {
+        if (periodFilter) {
+          for (const panel of document.querySelectorAll("[data-period]")) {
+            panel.hidden = panel.dataset.period !== periodFilter.value;
+          }
+        }
+        if (contextFilter) {
+          for (const row of document.querySelectorAll("[data-context]")) {
+            row.hidden = contextFilter.value !== "all" && row.dataset.context !== contextFilter.value;
+          }
+        }
+      };
+      if (periodFilter) periodFilter.addEventListener("change", updateScope);
+      if (contextFilter) contextFilter.addEventListener("change", updateScope);
+      updateScope();
+
+      const criterionCapabilityFilter = document.querySelector("[data-criterion-capability-filter]");
+      const criterionStatus = document.querySelector("[data-criterion-status]");
+      const updateCriterionCapability = () => {
+        if (!criterionCapabilityFilter) return;
+        const selected = criterionCapabilityFilter.value;
+        for (const section of document.querySelectorAll("[data-criterion-capability]")) {
+          section.hidden = section.dataset.criterionCapability !== selected;
+        }
+        if (criterionStatus) {
+          const option = criterionCapabilityFilter.options[criterionCapabilityFilter.selectedIndex];
+          criterionStatus.textContent = `Showing five acceptance criteria for ${option.text}.`;
+        }
+      };
+      if (criterionCapabilityFilter) {
+        criterionCapabilityFilter.addEventListener("change", updateCriterionCapability);
+      }
+      updateCriterionCapability();
+
+      const evidenceSearch = document.querySelector("[data-evidence-search]");
+      if (evidenceSearch) {
+        const typeFilter = document.querySelector("[data-evidence-type-filter]");
+        const classificationFilter = document.querySelector("[data-evidence-classification-filter]");
+        const cards = [...document.querySelectorAll("[data-evidence-card]")];
+        const status = document.querySelector("[data-evidence-status]");
+        const updateEvidence = () => {
+          const query = evidenceSearch.value.trim().toLocaleLowerCase();
+          let visible = 0;
+          for (const card of cards) {
+            const matches = card.dataset.search.includes(query)
+              && (!typeFilter || typeFilter.value === "all" || card.dataset.type === typeFilter.value)
+              && (!classificationFilter || classificationFilter.value === "all" || card.dataset.classification === classificationFilter.value);
+            card.hidden = !matches;
+            if (matches) visible += 1;
+          }
+          status.textContent = `${visible} of ${cards.length} evidence items shown`;
+        };
+        evidenceSearch.addEventListener("input", updateEvidence);
+        if (typeFilter) typeFilter.addEventListener("change", updateEvidence);
+        if (classificationFilter) classificationFilter.addEventListener("change", updateEvidence);
+        updateEvidence();
+      }
+
+      const severityFilter = document.querySelector("[data-finding-severity-filter]");
+      const classificationFilter = document.querySelector("[data-finding-classification-filter]");
+      if (severityFilter || classificationFilter) {
+        const cards = [...document.querySelectorAll("[data-finding-card]")];
+        const status = document.querySelector("[data-finding-status]");
+        const updateFindings = () => {
+          let visible = 0;
+          for (const card of cards) {
+            const classes = card.dataset.classification.split("|");
+            const matches = (!severityFilter || severityFilter.value === "all" || card.dataset.severity === severityFilter.value)
+              && (!classificationFilter || classificationFilter.value === "all" || classes.includes(classificationFilter.value));
+            card.hidden = !matches;
+            if (matches) visible += 1;
+          }
+          status.textContent = `${visible} of ${cards.length} findings shown`;
+        };
+        if (severityFilter) severityFilter.addEventListener("change", updateFindings);
+        if (classificationFilter) classificationFilter.addEventListener("change", updateFindings);
+        updateFindings();
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+<title id="title">Information Landscape</title>
+<desc id="desc">Authoritative source: models/logical/model.json</desc>
+<rect width="100%" height="100%" fill="#f2f6f8"/>
+<style>.box{fill:#fff;stroke:#123f62;stroke-width:1}.label{font:14px Tahoma,Arial,sans-serif;fill:#172b3a}.rel{font:11px Tahoma,Arial,sans-serif;fill:#435b6d}</style>
+<rect class="box" x="40" y="70" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="94">Data Domain</text>
+<rect class="box" x="390" y="70" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="94">Data Asset</text>
+<rect class="box" x="740" y="70" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="94">Data Product</text>
+<rect class="box" x="40" y="150" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="174">Data Flow</text>
+<rect class="box" x="390" y="150" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="174">Application</text>
+<rect class="box" x="740" y="150" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="174">Technology Platform</text>
+<line x1="1000" y1="88" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="82">Data Product Composition | consuming product [0..n] to supporting asset [0..n]</text>
+<line x1="650" y1="168" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="122">Application Data Asset Use | using application [0..n] to used asset [0..n]</text>
+</svg>

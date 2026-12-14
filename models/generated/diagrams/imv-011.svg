@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="505" viewBox="0 0 1100 505" role="img" aria-labelledby="title desc">
+<title id="title">Governance Improvement</title>
+<desc id="desc">Authoritative source: models/logical/model.json</desc>
+<rect width="100%" height="100%" fill="#f2f6f8"/>
+<style>.box{fill:#fff;stroke:#123f62;stroke-width:1}.label{font:14px Tahoma,Arial,sans-serif;fill:#172b3a}.rel{font:11px Tahoma,Arial,sans-serif;fill:#435b6d}</style>
+<rect class="box" x="40" y="70" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="94">Assessment Finding</text>
+<rect class="box" x="390" y="70" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="94">Finding Classification</text>
+<rect class="box" x="740" y="70" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="94">Finding Severity</text>
+<rect class="box" x="40" y="150" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="174">Finding Severity Determination</text>
+<rect class="box" x="390" y="150" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="174">Governance Gap</text>
+<rect class="box" x="740" y="150" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="174">Recommendation</text>
+<rect class="box" x="40" y="230" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="254">Management Decision</text>
+<line x1="300" y1="88" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="82">Finding Classification | finding [0..n] to classification [1..n]</text>
+<line x1="300" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="122">Finding Severity Determination | finding [1..1] to severity determination [0..n]</text>
+<line x1="300" y1="168" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="122">Severity Classification Determination | determination [0..n] to severity [1..1]</text>
+<line x1="1000" y1="168" x2="40" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="122">Recommendation Finding | recommendation [0..n] to finding [0..n]</text>
+<line x1="300" y1="248" x2="740" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="202">Management Decision Recommendation | decision [0..n] to recommendation [0..n]</text>
+</svg>
