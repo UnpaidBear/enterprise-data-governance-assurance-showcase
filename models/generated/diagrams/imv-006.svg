@@ -1,24 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
-<title id="title">Governance Reference</title>
+<title id="title">Assessment Evaluations</title>
 <desc id="desc">Authoritative source: models/logical/model.json</desc>
 <rect width="100%" height="100%" fill="#f2f6f8"/>
 <style>.box{fill:#fff;stroke:#123f62;stroke-width:1}.label{font:14px Tahoma,Arial,sans-serif;fill:#172b3a}.rel{font:11px Tahoma,Arial,sans-serif;fill:#435b6d}</style>
 <rect class="box" x="40" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="94">Governance Principle</text>
+<text class="label" x="50" y="94">Assessment Unit</text>
 <rect class="box" x="390" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="94">Governance Capability</text>
+<text class="label" x="400" y="94">Criterion Evaluation</text>
 <rect class="box" x="740" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="750" y="94">Capability Group</text>
+<text class="label" x="750" y="94">Evidence Contribution</text>
 <rect class="box" x="40" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="174">Control Objective</text>
+<text class="label" x="50" y="174">Evidence Evaluation</text>
 <rect class="box" x="390" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="174">Governance Control</text>
+<text class="label" x="400" y="174">Assessment Conclusion</text>
 <rect class="box" x="740" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="750" y="174">Control Implementation</text>
-<line x1="650" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="122">Capability Control Objective | capability [0..n] to objective [0..n]</text>
-<line x1="300" y1="168" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="308" y="162">Control Objective Governance Control | objective [0..n] to control [0..n]</text>
+<text class="label" x="750" y="174">Conclusion Supporting Evaluation</text>
+<line x1="300" y1="88" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="122">Assessment Unit Conclusion | unit [1..1] to conclusion [0..n]</text>
 <line x1="650" y1="168" x2="740" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="658" y="162">Governance Control Implementation | reference control [0..n] to implementation [0..n]</text>
+<text class="rel" x="658" y="162">Conclusion Supporting Evaluation | conclusion [1..1] to supporting link [0..n]</text>
+<line x1="300" y1="88" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="82">Unit Criterion Evaluation | unit [1..1] to evaluation [0..n]</text>
+<line x1="300" y1="168" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="122">Evidence Evaluation Contribution | evidence evaluation [1..1] to contribution [0..n]</text>
+<line x1="650" y1="88" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="82">Criterion Evaluation Contribution | criterion evaluation [1..1] to contribution [0..n]</text>
+<line x1="650" y1="88" x2="740" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="122">Criterion Supporting Evaluation | criterion evaluation [1..1] to supporting link [0..n]</text>
 </svg>

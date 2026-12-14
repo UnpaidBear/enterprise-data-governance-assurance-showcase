@@ -1,24 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="395" viewBox="0 0 1100 395" role="img" aria-labelledby="title desc">
-<title id="title">Improvement Delivery</title>
+<title id="title">Targets</title>
 <desc id="desc">Authoritative source: models/logical/model.json</desc>
 <rect width="100%" height="100%" fill="#f2f6f8"/>
 <style>.box{fill:#fff;stroke:#123f62;stroke-width:1}.label{font:14px Tahoma,Arial,sans-serif;fill:#172b3a}.rel{font:11px Tahoma,Arial,sans-serif;fill:#435b6d}</style>
 <rect class="box" x="40" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="94">Improvement Action</text>
+<text class="label" x="50" y="94">Scope Version</text>
 <rect class="box" x="390" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="94">Improvement Initiative</text>
+<text class="label" x="400" y="94">Assessment Unit</text>
 <rect class="box" x="740" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="750" y="94">Action Dependency</text>
+<text class="label" x="750" y="94">Assessment Conclusion</text>
 <rect class="box" x="40" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="174">Effectiveness Evaluation</text>
+<text class="label" x="50" y="174">Target Maturity Determination</text>
 <rect class="box" x="390" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="174">Target Maturity Determination</text>
-<line x1="650" y1="88" x2="40" y2="88" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="82">Improvement Initiative Action | initiative [0..n] to action [0..n]</text>
+<text class="label" x="400" y="174">Party</text>
+<line x1="650" y1="88" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="82">Assessment Unit Conclusion | unit [1..1] to conclusion [0..n]</text>
+<line x1="300" y1="88" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="82">Scope Version Assessment Unit | scope version [1..1] to unit [0..n]</text>
 <line x1="300" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="122">Action Effectiveness Evaluation | action [1..1] to evaluation [0..n]</text>
-<line x1="1000" y1="88" x2="40" y2="88" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="82">Action Dependency Predecessor | action dependency [1..1] to predecessor action [0..n]</text>
-<line x1="1000" y1="88" x2="40" y2="88" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="82">Action Dependency Successor | action dependency [1..1] to successor action [0..n]</text>
+<text class="rel" x="48" y="122">Target Scope | scope [1..1] to target [0..n]</text>
+<line x1="650" y1="168" x2="40" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="122">Scope Approver | scope approver [0..1] to scope version [0..n]</text>
+<line x1="650" y1="168" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="122">Conclusion Author | author [1..1] to assessment conclusion [0..n]</text>
+<line x1="650" y1="168" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="162">Target Decision Authority | authority [1..1] to target maturity determination [0..n]</text>
 </svg>

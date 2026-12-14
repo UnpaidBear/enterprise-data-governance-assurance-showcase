@@ -1,28 +1,144 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="505" viewBox="0 0 1100 505" role="img" aria-labelledby="title desc">
-<title id="title">Integrated Information Architecture</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1440" viewBox="0 0 1100 1440" role="img" aria-labelledby="title desc">
+<title id="title">Integrated Governance Engagement</title>
 <desc id="desc">Authoritative source: models/logical/model.json</desc>
 <rect width="100%" height="100%" fill="#f2f6f8"/>
 <style>.box{fill:#fff;stroke:#123f62;stroke-width:1}.label{font:14px Tahoma,Arial,sans-serif;fill:#172b3a}.rel{font:11px Tahoma,Arial,sans-serif;fill:#435b6d}</style>
 <rect class="box" x="40" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="94">Enterprise</text>
+<text class="label" x="50" y="94">Party</text>
 <rect class="box" x="390" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="94">Governance Assessment</text>
+<text class="label" x="400" y="94">Responsibility Assignment</text>
 <rect class="box" x="740" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="750" y="94">Governance Capability</text>
+<text class="label" x="750" y="94">Governance Assessment</text>
 <rect class="box" x="40" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="174">Assessment Unit</text>
+<text class="label" x="50" y="174">Scope Version</text>
 <rect class="box" x="390" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="174">Assessment Conclusion</text>
+<text class="label" x="400" y="174">Assessment Unit</text>
 <rect class="box" x="740" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="750" y="174">Assessment Finding</text>
+<text class="label" x="750" y="174">Applicability Determination</text>
 <rect class="box" x="40" y="230" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="254">Improvement Action</text>
+<text class="label" x="50" y="254">Evidence Item</text>
+<rect class="box" x="390" y="230" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="254">Evidence Item Version</text>
+<rect class="box" x="740" y="230" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="254">Evidence Evaluation</text>
+<rect class="box" x="40" y="310" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="334">Evidence Contribution</text>
+<rect class="box" x="390" y="310" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="334">Criterion Evaluation</text>
+<rect class="box" x="740" y="310" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="334">Assessment Conclusion</text>
+<rect class="box" x="40" y="390" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="414">Conclusion Supporting Evaluation</text>
+<rect class="box" x="390" y="390" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="414">Assessment Limitation</text>
+<rect class="box" x="740" y="390" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="414">Assessment Review</text>
+<rect class="box" x="40" y="470" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="494">Conclusion Approval</text>
+<rect class="box" x="390" y="470" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="494">Publication Decision</text>
+<rect class="box" x="740" y="470" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="494">Assessment Finding</text>
+<rect class="box" x="40" y="550" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="574">Finding Classification Assignment</text>
+<rect class="box" x="390" y="550" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="574">Recommendation</text>
+<rect class="box" x="740" y="550" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="574">Management Decision</text>
+<rect class="box" x="40" y="630" width="260" height="36" rx="5"/>
+<text class="label" x="50" y="654">Improvement Action</text>
+<rect class="box" x="390" y="630" width="260" height="36" rx="5"/>
+<text class="label" x="400" y="654">Effectiveness Evaluation</text>
+<rect class="box" x="740" y="630" width="260" height="36" rx="5"/>
+<text class="label" x="750" y="654">Target Maturity Determination</text>
+<line x1="300" y1="88" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="82">Party Responsibility Assignment | responsible party [1..1] to assignment [0..n]</text>
+<line x1="650" y1="168" x2="740" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="162">Assessment Unit Applicability | unit [1..1] to determination [0..n]</text>
+<line x1="300" y1="248" x2="390" y2="248" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="242">Evidence Item Version | item [1..1] to version [1..n]</text>
+<line x1="650" y1="248" x2="740" y2="248" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="242">Evidence Version Evaluation | version [1..1] to evaluation [0..n]</text>
+<line x1="650" y1="168" x2="740" y2="328" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="242">Assessment Unit Conclusion | unit [1..1] to conclusion [0..n]</text>
+<line x1="1000" y1="328" x2="40" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="362">Conclusion Supporting Evaluation | conclusion [1..1] to supporting link [0..n]</text>
+<line x1="1000" y1="328" x2="40" y2="488" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="402">Conclusion Approval | conclusion [1..1] to approval [0..n]</text>
+<line x1="1000" y1="488" x2="740" y2="328" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="748" y="402">Assessment Finding Conclusion | finding [0..n] to conclusion [0..n]</text>
+<line x1="650" y1="568" x2="740" y2="488" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="522">Recommendation Finding | recommendation [0..n] to finding [0..n]</text>
+<line x1="1000" y1="568" x2="390" y2="568" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="562">Management Decision Recommendation | decision [0..n] to recommendation [1..n]</text>
+<line x1="300" y1="648" x2="390" y2="568" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="602">Improvement Action Recommendation | action [0..n] to recommendation [1..n]</text>
+<line x1="1000" y1="328" x2="390" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="362">Assessment Conclusion Limitation | conclusion [0..n] to limitation [0..n]</text>
+<line x1="300" y1="648" x2="390" y2="648" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="642">Action Effectiveness Evaluation | action [1..1] to evaluation [0..n]</text>
+<line x1="650" y1="648" x2="740" y2="248" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="442">Effectiveness Evaluation Supporting Evidence Evaluation | effectiveness evaluation [0..n] to evidence evaluation [0..n]</text>
+<line x1="300" y1="648" x2="740" y2="568" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="602">Improvement Action Authorising Decision | action [0..n] to authorising decision [0..n]</text>
 <line x1="1000" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="122">Assessment Unit Capability | reference governance capability [1..1] to contextual assessment unit [0..n]</text>
-<line x1="650" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="122">Governance Assessment Unit | undertaking [1..1] to assessment unit [0..n]</text>
+<text class="rel" x="48" y="122">Assessment Scope Version | assessment [1..1] to scope version [1..n]</text>
 <line x1="300" y1="168" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="308" y="162">Assessment Unit Conclusion | assessed unit [1..1] to conclusion [0..n]</text>
-<line x1="1000" y1="168" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="398" y="162">Assessment Finding Conclusion | finding [0..n] to related conclusion [0..n]</text>
+<text class="rel" x="308" y="162">Scope Version Assessment Unit | scope version [1..1] to unit [0..n]</text>
+<line x1="300" y1="168" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="122">Scope Responsibility Assignment | scope [1..1] to assignment [0..n]</text>
+<line x1="650" y1="168" x2="390" y2="328" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="242">Unit Criterion Evaluation | unit [1..1] to evaluation [0..n]</text>
+<line x1="1000" y1="248" x2="40" y2="328" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="282">Evidence Evaluation Contribution | evidence evaluation [1..1] to contribution [0..n]</text>
+<line x1="650" y1="328" x2="40" y2="328" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="322">Criterion Evaluation Contribution | criterion evaluation [1..1] to contribution [0..n]</text>
+<line x1="650" y1="328" x2="40" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="362">Criterion Supporting Evaluation | criterion evaluation [1..1] to supporting link [0..n]</text>
+<line x1="1000" y1="488" x2="40" y2="568" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="522">Finding Classification | finding [1..1] to classification assignment [0..n]</text>
+<line x1="1000" y1="88" x2="390" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="242">Assessment Limitation | assessment [1..1] to limitation [0..n]</text>
+<line x1="1000" y1="88" x2="740" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="748" y="242">Assessment Review | assessment [1..1] to review [0..n]</text>
+<line x1="1000" y1="328" x2="740" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="748" y="362">Conclusion Review | conclusion [0..1] to review [0..n]</text>
+<line x1="1000" y1="408" x2="40" y2="488" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="442">Approval Review | review [1..1] to approval [0..n]</text>
+<line x1="1000" y1="88" x2="390" y2="488" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="282">Assessment Communication Decision | assessment [1..1] to communication decision [0..n]</text>
+<line x1="650" y1="168" x2="740" y2="488" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="322">Unit Finding | unit [1..1] to finding [0..n]</text>
+<line x1="300" y1="168" x2="740" y2="648" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="402">Target Scope | scope [1..1] to target [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="82">Assessment Sponsor | sponsor [1..1] to governance assessment [0..n]</text>
+<line x1="300" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="122">Scope Approver | scope approver [0..1] to scope version [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="122">Applicability Decision Maker | decision maker [1..1] to applicability determination [0..n]</text>
+<line x1="300" y1="88" x2="40" y2="248" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="162">Evidence Owner | evidence owner [1..1] to evidence item [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="248" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="162">Evidence Evaluator | evaluator [1..1] to evidence evaluation [0..n]</text>
+<line x1="300" y1="88" x2="390" y2="328" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="202">Criterion Assessor | assessor [1..1] to criterion evaluation [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="328" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="202">Conclusion Author | author [1..1] to assessment conclusion [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="242">Assessment Reviewer | reviewer [1..1] to assessment review [0..n]</text>
+<line x1="300" y1="88" x2="40" y2="488" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="282">Conclusion Decision Authority | authority [1..1] to conclusion approval [0..n]</text>
+<line x1="300" y1="88" x2="390" y2="488" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="282">Communication Decision Authority | authority [1..1] to publication decision [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="568" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="322">Management Decision Authority | authority [1..1] to management decision [0..n]</text>
+<line x1="300" y1="88" x2="40" y2="648" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="362">Action Owner | owner [0..1] to improvement action [0..n]</text>
+<line x1="300" y1="88" x2="390" y2="648" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="362">Effectiveness Evaluator | evaluator [1..1] to effectiveness evaluation [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="648" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="362">Target Decision Authority | authority [1..1] to target maturity determination [0..n]</text>
+<line x1="650" y1="328" x2="740" y2="408" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="362">Criterion Evaluation Review | reviewed criterion evaluation [0..1] to review [0..n]</text>
 </svg>

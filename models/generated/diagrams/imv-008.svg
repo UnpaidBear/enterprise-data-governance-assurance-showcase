@@ -1,32 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
-<title id="title">Assessment Scope</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+<title id="title">Review and Approval</title>
 <desc id="desc">Authoritative source: models/logical/model.json</desc>
 <rect width="100%" height="100%" fill="#f2f6f8"/>
 <style>.box{fill:#fff;stroke:#123f62;stroke-width:1}.label{font:14px Tahoma,Arial,sans-serif;fill:#172b3a}.rel{font:11px Tahoma,Arial,sans-serif;fill:#435b6d}</style>
 <rect class="box" x="40" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="94">Assessment Mandate</text>
+<text class="label" x="50" y="94">Governance Assessment</text>
 <rect class="box" x="390" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="94">Governance Assessment</text>
+<text class="label" x="400" y="94">Assessment Conclusion</text>
 <rect class="box" x="740" y="70" width="260" height="36" rx="5"/>
-<text class="label" x="750" y="94">Assessment Scope</text>
+<text class="label" x="750" y="94">Assessment Review</text>
 <rect class="box" x="40" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="174">Scope Version</text>
+<text class="label" x="50" y="174">Conclusion Approval</text>
 <rect class="box" x="390" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="174">Assessment Unit</text>
+<text class="label" x="400" y="174">Publication Decision</text>
 <rect class="box" x="740" y="150" width="260" height="36" rx="5"/>
-<text class="label" x="750" y="174">Assessment Context</text>
-<rect class="box" x="40" y="230" width="260" height="36" rx="5"/>
-<text class="label" x="50" y="254">Assessment Period</text>
-<rect class="box" x="390" y="230" width="260" height="36" rx="5"/>
-<text class="label" x="400" y="254">Assessment Coverage Baseline</text>
-<line x1="1000" y1="168" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="398" y="162">Assessment Unit Context | reference assessment context [1..1] to contextual assessment unit [0..n]</text>
-<line x1="300" y1="248" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="308" y="202">Assessment Unit Period | applicable assessment period [1..1] to contextual assessment unit [0..n]</text>
-<line x1="650" y1="88" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="398" y="122">Governance Assessment Unit | undertaking [1..1] to assessment unit [0..n]</text>
-<line x1="300" y1="88" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="308" y="82">Assessment Mandate Assessment | mandate [1..1] to assessment [0..n]</text>
+<text class="label" x="750" y="174">Party</text>
+<line x1="650" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="122">Conclusion Approval | conclusion [1..1] to approval [0..n]</text>
+<line x1="300" y1="88" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="82">Assessment Review | assessment [1..1] to review [0..n]</text>
+<line x1="650" y1="88" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="658" y="82">Conclusion Review | conclusion [0..1] to review [0..n]</text>
 <line x1="1000" y1="88" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
-<text class="rel" x="48" y="122">Assessment Scope Version | scope [1..1] to scope version [0..n]</text>
+<text class="rel" x="48" y="122">Approval Review | review [1..1] to approval [0..n]</text>
+<line x1="300" y1="88" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="308" y="122">Assessment Communication Decision | assessment [1..1] to communication decision [0..n]</text>
+<line x1="1000" y1="168" x2="40" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="122">Assessment Sponsor | sponsor [1..1] to governance assessment [0..n]</text>
+<line x1="1000" y1="168" x2="390" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="122">Conclusion Author | author [1..1] to assessment conclusion [0..n]</text>
+<line x1="1000" y1="168" x2="740" y2="88" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="748" y="122">Assessment Reviewer | reviewer [1..1] to assessment review [0..n]</text>
+<line x1="1000" y1="168" x2="40" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="48" y="162">Conclusion Decision Authority | authority [1..1] to conclusion approval [0..n]</text>
+<line x1="1000" y1="168" x2="390" y2="168" stroke="#006a70" stroke-width="1.5"/>
+<text class="rel" x="398" y="162">Communication Decision Authority | authority [1..1] to publication decision [0..n]</text>
 </svg>
